@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# testing
+coverage/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+
+# misc
+.DS_Store
+*.pem
+.env
+.env*.local
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# turbo
+.turbo
+
+# upload artifacts
+upload/
+
+# temp files
+*.json
+!package.json
+!tsconfig.json
+!components.json
+*.log
+worklog.md
+SUGGESTED_README_UPDATES.md
+QADR_README.md
